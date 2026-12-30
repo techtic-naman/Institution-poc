@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 
 import { api, Enquiry, FieldValue, Tracked } from "../api";
 import { day, label, moment, OPTIONS, shown } from "../labels";
-import { Badge, History, Loading, Notice, Origin, Panel, Select, useAction, useLoad } from "../ui";
+import { Badge, copyText, History, Loading, Notice, Origin, Panel, Select, useAction, useLoad } from "../ui";
 
 type Save = (body: Record<string, unknown>) => Promise<boolean>;
 
@@ -50,7 +50,7 @@ function Draft({ e, busy, save }: { e: Enquiry; busy: boolean; save: Save }) {
   const [copied, setCopied] = useState(false);
   const { data: ref } = useLoad(api.reference, []);
   useEffect(() => setText(e.email_draft), [e.email_draft]);
-  const copy = async () => { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 2000); };
+  const copy = async () => { if (await copyText(text)) { setCopied(true); setTimeout(() => setCopied(false), 2000); } };
   return (
     <Panel title="Email draft" aside={e.email_draft_edited ? <span className="origin staff_confirmed">Edited by staff</span> : e.email_draft && <Origin source="ai_extracted" />}>
       <p className="muted">This app cannot send email. Edit the draft, fill in the placeholders, then copy it into your own email.</p>

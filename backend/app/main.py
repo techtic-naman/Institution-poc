@@ -1,9 +1,11 @@
 import logging
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 from sqlalchemy.exc import SQLAlchemyError
 
 from app import migrate
@@ -13,6 +15,7 @@ from app.routers import cases, enquiries, shared
 from app.seed import seed_if_empty
 
 logger = logging.getLogger("app")
+WEBSITE = Path(__file__).resolve().parents[2] / "frontend" / "dist"
 
 
 @asynccontextmanager
@@ -53,3 +56,16 @@ def database_error(request: Request, exc: SQLAlchemyError) -> JSONResponse:
 @app.get("/api/health")
 def health() -> dict[str, str]:
     return {"status": "ok", "app": settings.app_name}
+
+
+def serve_website(to: FastAPI, folder: Path) -> None:
+    """Serve the built frontend from this app, so a server needs only one port."""
+    if (folder / "index.html").is_file():
+        to.mount("/", StaticFiles(directory=folder, html=True), name="website")
+    else:
+        logger.warning("No website build in %s. Only the API is served. Run: npm run build", folder)
+
+
+# Locally the Vite dev server shows the current code. Mounted last, so it never hides an API route.
+if not local:
+    serve_website(app, WEBSITE)

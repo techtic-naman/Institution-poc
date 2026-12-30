@@ -1,4 +1,5 @@
-const BASE_URL: string = import.meta.env.VITE_API_URL ?? "http://localhost:8000";
+// A build talks to the address it was opened from. Set VITE_API_URL only if the API runs somewhere else.
+const BASE_URL: string = import.meta.env.VITE_API_URL ?? (import.meta.env.PROD ? "" : "http://localhost:8000");
 const TOKEN_KEY = "poc-session";
 
 export type Source = "staff_confirmed" | "user_entered" | "ai_extracted" | "none";

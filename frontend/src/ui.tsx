@@ -59,6 +59,20 @@ export function saveFile(content: Blob, name: string) {
   URL.revokeObjectURL(url);
 }
 
+/** Copies text. Browsers offer navigator.clipboard only on https and localhost, so plain http uses the older way. */
+export async function copyText(text: string): Promise<boolean> {
+  if (navigator.clipboard) {
+    try { await navigator.clipboard.writeText(text); return true; } catch { /* use the older way */ }
+  }
+  const box = Object.assign(document.createElement("textarea"), { value: text });
+  box.style.position = "fixed";
+  document.body.append(box);
+  box.select();
+  const copied = document.execCommand("copy");
+  box.remove();
+  return copied;
+}
+
 /** Loads data and exposes loading, error and retry. */
 export function useLoad<T>(load: () => Promise<T>, deps: unknown[]) {
   const [data, setData] = useState<T | null>(null);

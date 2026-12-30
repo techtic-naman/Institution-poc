@@ -7,11 +7,13 @@ from datetime import timedelta
 import httpx
 import openai
 import pytest
+from fastapi import FastAPI
+from fastapi.testclient import TestClient
 from pydantic import ValidationError
 
 from app import llm
 from app.explain import ExplanationOutput
-from app.main import app
+from app.main import app, health, serve_website
 from app.seed import seed_data
 from app.services import today
 from app.triage import FALLBACK_DRAFT, TriageOutput, build_prompt
@@ -74,6 +76,25 @@ def new_case(client, **changes) -> dict:
 
 def active(case: dict) -> list[str]:
     return [x["rule_id"] for x in case["exceptions"] if x["status"] in ("open", "acknowledged")]
+
+
+# --- One port for the website and the API ---
+
+
+def test_server_also_serves_the_built_website(tmp_path):
+    site = FastAPI()
+    site.get("/api/health")(health)
+    serve_website(site, tmp_path)  # no build yet: only the API
+    assert TestClient(site).get("/").status_code == 404
+
+    (tmp_path / "index.html").write_text("<title>PoC</title>")
+    (tmp_path.parent / "secret.txt").write_text("private")
+    serve_website(site, tmp_path)
+    web = TestClient(site)
+    assert "<title>PoC</title>" in web.get("/").text
+    assert web.get("/api/health").json()["status"] == "ok"
+    assert web.get("/api/nothing-here").status_code == 404
+    assert web.get("/%2e%2e/secret.txt").status_code == 404
 
 
 # --- Access ---
