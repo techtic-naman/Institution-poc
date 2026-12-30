@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2
+alembic>=1.13
+psycopg[binary]
+pydantic-settings
+openai
+python-multipart
+httpx
+pytest
+ruff
+pyyaml
+tzdata

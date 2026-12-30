@@ -1,0 +1,83 @@
+# Demo rules and thresholds. ILLUSTRATIVE: not Institutional 1031 policy until their reviewer approves them.
+# The five values under `thresholds` can also be changed in the app (Demo admin); that change is stored in the database.
+
+deadline_rule_version: deferred-v1-unapproved
+# "Today" for deadlines and stale checks is the date in this time zone.
+business_timezone: America/New_York
+
+thresholds:
+  identification_warning_days: 10
+  completion_warning_days: 30
+  stale_case_days: 14
+  near_closing_days: 14
+  min_confidence_percent: 60
+
+threshold_limits: # lowest and highest value accepted in Demo admin
+  identification_warning_days: [1, 45]
+  completion_warning_days: [1, 180]
+  stale_case_days: [1, 90]
+  near_closing_days: [1, 90]
+  min_confidence_percent: [0, 100]
+
+deferred:
+  identification_days: 45
+  exchange_days: 180
+
+# Proposed date rules for other exchange types. NOT APPROVED. Off means "Manual review required" and no date, as
+# the scope of work requires. An administrator can switch them on in Demo admin for an internal look.
+# After written approval: set enabled to true and give the version a new name, for example reverse-v1.
+proposed_date_rules:
+  reverse:
+    enabled: false
+    version: reverse-v1-proposed
+  improvement:
+    enabled: false
+    version: improvement-v1-proposed
+
+# Facts staff should confirm, with the reason shown in the app.
+enquiry_gaps:
+  exchange_type: The type of exchange decides which process and documents apply.
+  property_location: The property location is needed to open a file and involve the right parties.
+  estimated_value: An estimated value helps staff plan the exchange. It is only an estimate.
+  expected_closing_date: Without an exact closing date, staff cannot tell how urgent this is.
+  transaction_stage: Staff need to know whether a contract is signed or the sale has closed.
+  relinquished_sale_status: In a reverse exchange, staff need to know where the sale of the current property stands.
+  improvement_scope: In an improvement exchange, staff need the planned work and how long it will take.
+
+exception_rules:
+  EX-01:
+    title: Identification deadline approaching
+    action: Verify whether the identification was received and update the status.
+  EX-02:
+    title: Identification deadline passed
+    action: Review immediately and verify the identification status with the responsible professional.
+  EX-03:
+    title: Exchange completion not confirmed
+    action: Confirm the closing plan and the current status of the remaining purchase or sale.
+  EX-04:
+    title: Case information missing
+    action: Request or confirm the missing information.
+  EX-05:
+    title: No recent update
+    action: Check progress with the case owner or partner and update the case.
+  EX-06:
+    title: Dates or statuses do not agree
+    action: Have a person check the dates and statuses against the case file.
+
+# AI text matching one of these is rejected: the AI must not promise outcomes or decide compliance.
+blocked_phrases:
+  - '\bguarantee[ds]?\b'
+  - '\btax[- ]free\b'
+  - '\b(?:you|client|they|it|this|exchange|transaction|property|sale|will|would|should|does|do|can|could|likely|probably|fully) qualif(?:y|ies)\b'
+  - '\bexchange (?:is|has been) approved\b'
+  - '\b(?:is|are|be|confirmed|fully|you[’'']re) eligible\b'
+  - '\b(?:owe|owes|pay|pays) no (?:\w+ ){0,2}tax(?:es)?\b'
+  - '\b(?:not|won[’'']t|don[’'']t) (?:have to |need to )?(?:owe|pay)\b[^.]{0,25}\btax'
+  - '\b(?:can|will|would|could|lets? you) (?:\w+ )?defer\b[^.]{0,40}\btax'
+  - '\bfull(?:y)? (?:tax[- ])?defer(?:ral|red)\b'
+  - '\bvalid (?:1031|like-kind|deferred|reverse|improvement|exchange)\b'
+  - '\bin (?:full )?compliance\b'
+  - '\bcase is (?:fine|valid|in order|disqualified)\b'
+  - '\bno tax(?:es)? (?:is|are|will be) (?:due|owed)\b'
+  - '\b(?:is|are|fully|remains) compliant\b'
+  - '\bno (?:further )?action (?:is )?(?:needed|required|necessary)\b'

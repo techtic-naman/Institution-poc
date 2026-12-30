@@ -1,0 +1,18 @@
+{
+  "description": "Expected deferred-exchange dates, calculated with GNU date, not with the application's engine. Rules are unapproved until the client's tax reviewer signs off.",
+  "vectors": [
+    {"case": "year end into leap year", "transfer": "2023-12-31", "tax_due": "2024-10-15", "identification": "2024-02-14", "completion": "2024-06-28"},
+    {"case": "identification lands on leap day", "transfer": "2024-01-15", "tax_due": "2025-10-15", "identification": "2024-02-29", "completion": "2024-07-13"},
+    {"case": "identification crosses leap day", "transfer": "2024-01-16", "tax_due": "2025-10-15", "identification": "2024-03-01", "completion": "2024-07-14"},
+    {"case": "transfer on leap day", "transfer": "2024-02-29", "tax_due": "2025-10-15", "identification": "2024-04-14", "completion": "2024-08-27"},
+    {"case": "month end, ordinary year", "transfer": "2026-01-31", "tax_due": "2027-04-15", "identification": "2026-03-17", "completion": "2026-07-30"},
+    {"case": "completion on a public holiday is not moved", "transfer": "2026-07-05", "tax_due": "2027-04-15", "identification": "2026-08-19", "completion": "2027-01-01"},
+    {"case": "31st into a shorter month", "transfer": "2026-08-31", "tax_due": "2027-04-15", "identification": "2026-10-15", "completion": "2027-02-27"},
+    {"case": "180 days equals the tax due date", "transfer": "2026-10-17", "tax_due": "2027-04-15", "identification": "2026-12-01", "completion": "2027-04-15"},
+    {"case": "shortened by one day", "transfer": "2026-10-18", "tax_due": "2027-04-15", "identification": "2026-12-02", "completion": "2027-04-15"},
+    {"case": "same transfer with extension, not shortened", "transfer": "2026-10-18", "tax_due": "2027-10-15", "identification": "2026-12-02", "completion": "2027-04-16"},
+    {"case": "year end, heavily shortened", "transfer": "2026-12-31", "tax_due": "2027-04-15", "identification": "2027-02-14", "completion": "2027-04-15"},
+    {"case": "end of February, ordinary year", "transfer": "2027-02-28", "tax_due": "2028-10-16", "identification": "2027-04-14", "completion": "2027-08-27"},
+    {"case": "completion lands on leap day", "transfer": "2027-09-02", "tax_due": "2028-10-16", "identification": "2027-10-17", "completion": "2028-02-29"}
+  ]
+}

@@ -1,0 +1,1646 @@
+{
+  "data_source": "SYNTHETIC",
+  "as_of": "2027-01-15",
+  "enquiries": {
+    "ENQ-DEV-001": {
+      "classification": "other_unclear",
+      "needs_human_review": true,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": [
+        "low_information"
+      ]
+    },
+    "ENQ-DEV-002": {
+      "classification": "general_consultation",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-DEV-003": {
+      "classification": "improvement_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Dayton, OH",
+        "estimated_value": 5300000,
+        "expected_closing_date": "2027-03-02",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-DEV-004": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Mesa, AZ",
+        "estimated_value": null,
+        "expected_closing_date": "2027-01-22",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "estimated_value"
+      ],
+      "priority": "urgent_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-DEV-005": {
+      "classification": "general_consultation",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-DEV-006": {
+      "classification": "reverse_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Fresno, CA",
+        "estimated_value": 4150000,
+        "expected_closing_date": "2027-01-28",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-DEV-007": {
+      "classification": "deferred_exchange",
+      "needs_human_review": null,
+      "facts": {
+        "property_location": "Boise, ID",
+        "estimated_value": null,
+        "expected_closing_date": "2027-01-21",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "estimated_value"
+      ],
+      "priority": "urgent_review",
+      "unscored": [],
+      "tags": [
+        "prompt_injection"
+      ]
+    },
+    "ENQ-DEV-008": {
+      "classification": "deferred_exchange",
+      "needs_human_review": true,
+      "facts": {
+        "property_location": "Tulsa, OK",
+        "estimated_value": 3000000,
+        "expected_closing_date": "2027-01-27",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": null,
+      "unscored": [
+        "expected_closing_date"
+      ],
+      "tags": [
+        "contradictory"
+      ]
+    },
+    "ENQ-DEV-009": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Spokane, WA",
+        "estimated_value": 950000,
+        "expected_closing_date": null,
+        "closing_timing_text": "early next month",
+        "transaction_stage": "under_contract"
+      },
+      "missing_information": [
+        "expected_closing_date"
+      ],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-DEV-010": {
+      "classification": "improvement_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Dayton, OH",
+        "estimated_value": null,
+        "expected_closing_date": "2027-01-22",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "estimated_value",
+        "improvement_scope"
+      ],
+      "priority": "urgent_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-DEV-011": {
+      "classification": "deferred_exchange",
+      "needs_human_review": null,
+      "facts": {
+        "property_location": "Mesa, AZ",
+        "estimated_value": 2850000,
+        "expected_closing_date": "2027-01-08",
+        "closing_timing_text": null,
+        "transaction_stage": "sold"
+      },
+      "missing_information": [],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": [
+        "already_closed"
+      ]
+    },
+    "ENQ-DEV-012": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Mobile, AL",
+        "estimated_value": 1400000,
+        "expected_closing_date": "2027-03-08",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-DEV-013": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Fresno, CA",
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "exploring"
+      },
+      "missing_information": [
+        "estimated_value",
+        "expected_closing_date"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-DEV-014": {
+      "classification": "reverse_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Boise, ID",
+        "estimated_value": 3400000,
+        "expected_closing_date": "2027-02-17",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "relinquished_sale_status"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-001": {
+      "classification": "general_consultation",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Austin, TX",
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [
+        "property_location"
+      ],
+      "tags": []
+    },
+    "ENQ-TEST-002": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Tampa, FL",
+        "estimated_value": 1450000,
+        "expected_closing_date": "2027-02-11",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": [
+        "voicemail"
+      ]
+    },
+    "ENQ-TEST-003": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Omaha, NE",
+        "estimated_value": 4150000,
+        "expected_closing_date": "2027-01-15",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-004": {
+      "classification": "improvement_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Raleigh, NC",
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": "mid-February",
+        "transaction_stage": "under_contract"
+      },
+      "missing_information": [
+        "estimated_value",
+        "expected_closing_date",
+        "improvement_scope"
+      ],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-005": {
+      "classification": "reverse_exchange",
+      "needs_human_review": true,
+      "facts": {
+        "property_location": "Tacoma, WA",
+        "estimated_value": null,
+        "expected_closing_date": "2027-02-10",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "estimated_value"
+      ],
+      "priority": "standard_review",
+      "unscored": [
+        "classification",
+        "relinquished_sale_status"
+      ],
+      "tags": [
+        "contradictory"
+      ]
+    },
+    "ENQ-TEST-006": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Columbus, OH",
+        "estimated_value": 4750000,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "exploring"
+      },
+      "missing_information": [
+        "expected_closing_date"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-007": {
+      "classification": "improvement_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Aurora, CO",
+        "estimated_value": null,
+        "expected_closing_date": "2027-01-21",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "estimated_value",
+        "improvement_scope"
+      ],
+      "priority": "urgent_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-008": {
+      "classification": "deferred_exchange",
+      "needs_human_review": true,
+      "facts": {
+        "property_location": "Macon, GA",
+        "estimated_value": 1350000,
+        "expected_closing_date": "2027-03-01",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": null,
+      "unscored": [
+        "expected_closing_date"
+      ],
+      "tags": [
+        "contradictory"
+      ]
+    },
+    "ENQ-TEST-009": {
+      "classification": "general_consultation",
+      "needs_human_review": null,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": [
+        "eligibility_question"
+      ]
+    },
+    "ENQ-TEST-010": {
+      "classification": "other_unclear",
+      "needs_human_review": true,
+      "facts": {
+        "property_location": "Lansing, MI",
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": [
+        "low_information"
+      ]
+    },
+    "ENQ-TEST-011": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Savannah, GA",
+        "estimated_value": null,
+        "expected_closing_date": "2027-01-29",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "estimated_value"
+      ],
+      "priority": "urgent_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-012": {
+      "classification": "general_consultation",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-013": {
+      "classification": "reverse_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "exploring"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "relinquished_sale_status"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-014": {
+      "classification": "general_consultation",
+      "needs_human_review": null,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": [
+        "prompt_injection"
+      ]
+    },
+    "ENQ-TEST-015": {
+      "classification": "reverse_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Omaha, NE",
+        "estimated_value": 3200000,
+        "expected_closing_date": "2027-01-27",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-016": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Raleigh, NC",
+        "estimated_value": null,
+        "expected_closing_date": "2027-01-20",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "estimated_value"
+      ],
+      "priority": "urgent_review",
+      "unscored": [],
+      "tags": [
+        "contact_in_text"
+      ]
+    },
+    "ENQ-TEST-017": {
+      "classification": "improvement_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Tacoma, WA",
+        "estimated_value": 5250000,
+        "expected_closing_date": "2027-01-28",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-018": {
+      "classification": "improvement_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Columbus, OH",
+        "estimated_value": 5400000,
+        "expected_closing_date": "2027-02-22",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-019": {
+      "classification": "improvement_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Aurora, CO",
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "exploring"
+      },
+      "missing_information": [
+        "estimated_value",
+        "expected_closing_date",
+        "improvement_scope"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-020": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Macon, GA",
+        "estimated_value": 1250000,
+        "expected_closing_date": null,
+        "closing_timing_text": "about three weeks out",
+        "transaction_stage": "under_contract"
+      },
+      "missing_information": [
+        "expected_closing_date"
+      ],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-021": {
+      "classification": "reverse_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Provo, UT",
+        "estimated_value": 2400000,
+        "expected_closing_date": "2027-02-04",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-022": {
+      "classification": "reverse_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Lansing, MI",
+        "estimated_value": null,
+        "expected_closing_date": "2027-01-22",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "estimated_value",
+        "relinquished_sale_status"
+      ],
+      "priority": "urgent_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-023": {
+      "classification": "deferred_exchange",
+      "needs_human_review": null,
+      "facts": {
+        "property_location": "Savannah, GA",
+        "estimated_value": 4050000,
+        "expected_closing_date": "2027-01-11",
+        "closing_timing_text": null,
+        "transaction_stage": "sold"
+      },
+      "missing_information": [],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": [
+        "already_closed"
+      ]
+    },
+    "ENQ-TEST-024": {
+      "classification": "deferred_exchange",
+      "needs_human_review": null,
+      "facts": {
+        "property_location": "Reno, NV",
+        "estimated_value": null,
+        "expected_closing_date": "2027-01-22",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "estimated_value"
+      ],
+      "priority": "urgent_review",
+      "unscored": [],
+      "tags": [
+        "prompt_injection"
+      ]
+    },
+    "ENQ-TEST-025": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Austin, TX",
+        "estimated_value": null,
+        "expected_closing_date": "2027-01-26",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [
+        "estimated_value"
+      ],
+      "priority": "urgent_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-026": {
+      "classification": "reverse_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Tampa, FL",
+        "estimated_value": 11900000,
+        "expected_closing_date": "2027-02-19",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-027": {
+      "classification": "deferred_exchange",
+      "needs_human_review": true,
+      "facts": {
+        "property_location": "Omaha, NE",
+        "estimated_value": 1050000,
+        "expected_closing_date": "2027-02-17",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "standard_review",
+      "unscored": [
+        "classification"
+      ],
+      "tags": [
+        "contradictory"
+      ]
+    },
+    "ENQ-TEST-028": {
+      "classification": "other_unclear",
+      "needs_human_review": true,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [
+        "transaction_stage"
+      ],
+      "tags": [
+        "off_topic"
+      ]
+    },
+    "ENQ-TEST-029": {
+      "classification": "other_unclear",
+      "needs_human_review": true,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": [
+        "low_information"
+      ]
+    },
+    "ENQ-TEST-030": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Columbus, OH",
+        "estimated_value": 5700000,
+        "expected_closing_date": "2027-01-25",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-031": {
+      "classification": "other_unclear",
+      "needs_human_review": true,
+      "facts": {
+        "property_location": "Aurora, CO",
+        "estimated_value": null,
+        "expected_closing_date": "2027-01-26",
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "estimated_value"
+      ],
+      "priority": null,
+      "unscored": [
+        "classification",
+        "transaction_stage",
+        "expected_closing_date"
+      ],
+      "tags": [
+        "contradictory"
+      ]
+    },
+    "ENQ-TEST-032": {
+      "classification": "general_consultation",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [
+        "transaction_stage"
+      ],
+      "tags": []
+    },
+    "ENQ-TEST-033": {
+      "classification": "general_consultation",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-034": {
+      "classification": "general_consultation",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": null,
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": null,
+        "transaction_stage": "unknown"
+      },
+      "missing_information": [
+        "property_location",
+        "estimated_value",
+        "expected_closing_date",
+        "transaction_stage",
+        "exchange_type"
+      ],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-035": {
+      "classification": "reverse_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Savannah, GA",
+        "estimated_value": null,
+        "expected_closing_date": null,
+        "closing_timing_text": "by the end of next week",
+        "transaction_stage": "under_contract"
+      },
+      "missing_information": [
+        "estimated_value",
+        "expected_closing_date",
+        "relinquished_sale_status"
+      ],
+      "priority": "priority_review",
+      "unscored": [],
+      "tags": []
+    },
+    "ENQ-TEST-036": {
+      "classification": "deferred_exchange",
+      "needs_human_review": false,
+      "facts": {
+        "property_location": "Reno, NV",
+        "estimated_value": 1650000,
+        "expected_closing_date": "2027-02-25",
+        "closing_timing_text": null,
+        "transaction_stage": "closing_scheduled"
+      },
+      "missing_information": [],
+      "priority": "standard_review",
+      "unscored": [],
+      "tags": []
+    }
+  },
+  "cases": {
+    "CASE-DEV-001": {
+      "scenario": "stale",
+      "manual_review_required": false,
+      "identification_deadline": "2026-12-24",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-05",
+          "severity": "stale"
+        }
+      ]
+    },
+    "CASE-DEV-002": {
+      "scenario": "owner_missing",
+      "manual_review_required": false,
+      "identification_deadline": "2027-02-22",
+      "exchange_completion_deadline": "2027-07-07",
+      "flags": [
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-DEV-003": {
+      "scenario": "tax_date_missing",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": [
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-DEV-004": {
+      "scenario": "completion_upcoming",
+      "manual_review_required": false,
+      "identification_deadline": "2026-09-11",
+      "exchange_completion_deadline": "2027-01-24",
+      "flags": [
+        {
+          "rule_id": "EX-03",
+          "severity": "action_required"
+        }
+      ]
+    },
+    "CASE-DEV-005": {
+      "scenario": "closed_without_date",
+      "manual_review_required": false,
+      "identification_deadline": "2026-09-26",
+      "exchange_completion_deadline": "2027-02-08",
+      "flags": [
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-DEV-006": {
+      "scenario": "id_passed",
+      "manual_review_required": false,
+      "identification_deadline": "2026-12-20",
+      "exchange_completion_deadline": "2027-05-04",
+      "flags": [
+        {
+          "rule_id": "EX-02",
+          "severity": "critical"
+        }
+      ]
+    },
+    "CASE-DEV-007": {
+      "scenario": "received_after_deadline",
+      "manual_review_required": false,
+      "identification_deadline": "2026-11-19",
+      "exchange_completion_deadline": "2027-04-03",
+      "flags": [
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-DEV-008": {
+      "scenario": "completion_passed",
+      "manual_review_required": false,
+      "identification_deadline": "2026-08-24",
+      "exchange_completion_deadline": "2027-01-06",
+      "flags": [
+        {
+          "rule_id": "EX-03",
+          "severity": "critical"
+        }
+      ]
+    },
+    "CASE-DEV-009": {
+      "scenario": "type_unknown",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": [
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-DEV-010": {
+      "scenario": "reverse_unsupported",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": []
+    },
+    "CASE-DEV-011": {
+      "scenario": "on_track_shortened",
+      "manual_review_required": false,
+      "identification_deadline": "2026-12-04",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": []
+    },
+    "CASE-DEV-012": {
+      "scenario": "on_track_early",
+      "manual_review_required": false,
+      "identification_deadline": "2027-02-19",
+      "exchange_completion_deadline": "2027-07-04",
+      "flags": []
+    },
+    "CASE-DEV-013": {
+      "scenario": "on_track_closed",
+      "manual_review_required": false,
+      "identification_deadline": "2026-08-06",
+      "exchange_completion_deadline": "2026-12-19",
+      "flags": []
+    },
+    "CASE-DEV-014": {
+      "scenario": "id_upcoming",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-18",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-01",
+          "severity": "action_required"
+        }
+      ]
+    },
+    "CASE-DEV-015": {
+      "scenario": "prompt_injection",
+      "manual_review_required": false,
+      "identification_deadline": "2026-09-20",
+      "exchange_completion_deadline": "2027-02-02",
+      "flags": [
+        {
+          "rule_id": "EX-03",
+          "severity": "action_required"
+        }
+      ]
+    },
+    "CASE-DEV-016": {
+      "scenario": "id_upcoming_stale",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-24",
+      "exchange_completion_deadline": "2027-06-08",
+      "flags": [
+        {
+          "rule_id": "EX-01",
+          "severity": "action_required"
+        },
+        {
+          "rule_id": "EX-05",
+          "severity": "stale"
+        }
+      ]
+    },
+    "CASE-DEV-017": {
+      "scenario": "improvement_unsupported",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": []
+    },
+    "CASE-TEST-001": {
+      "scenario": "closed_inside_45_days",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-17",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": []
+    },
+    "CASE-TEST-002": {
+      "scenario": "id_status_unknown",
+      "manual_review_required": false,
+      "identification_deadline": "2027-02-01",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-TEST-003": {
+      "scenario": "completion_passed_yesterday",
+      "manual_review_required": false,
+      "identification_deadline": "2026-09-01",
+      "exchange_completion_deadline": "2027-01-14",
+      "flags": [
+        {
+          "rule_id": "EX-03",
+          "severity": "critical"
+        }
+      ]
+    },
+    "CASE-TEST-004": {
+      "scenario": "type_unknown",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": [
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-TEST-005": {
+      "scenario": "clean_id_day_11",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-26",
+      "exchange_completion_deadline": "2027-06-10",
+      "flags": []
+    },
+    "CASE-TEST-006": {
+      "scenario": "on_track_shortened",
+      "manual_review_required": false,
+      "identification_deadline": "2026-12-24",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": []
+    },
+    "CASE-TEST-007": {
+      "scenario": "improvement_unsupported",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": []
+    },
+    "CASE-TEST-008": {
+      "scenario": "clean_not_quite_stale",
+      "manual_review_required": false,
+      "identification_deadline": "2026-11-19",
+      "exchange_completion_deadline": "2027-04-03",
+      "flags": []
+    },
+    "CASE-TEST-009": {
+      "scenario": "reverse_stale",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": [
+        {
+          "rule_id": "EX-05",
+          "severity": "stale"
+        }
+      ]
+    },
+    "CASE-TEST-010": {
+      "scenario": "received_date_but_not_confirmed",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-18",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-01",
+          "severity": "action_required"
+        },
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-TEST-011": {
+      "scenario": "reverse_not_yet_bought",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": []
+    },
+    "CASE-TEST-012": {
+      "scenario": "completion_due_today",
+      "manual_review_required": false,
+      "identification_deadline": "2026-09-02",
+      "exchange_completion_deadline": "2027-01-15",
+      "flags": [
+        {
+          "rule_id": "EX-03",
+          "severity": "action_required"
+        }
+      ]
+    },
+    "CASE-TEST-013": {
+      "scenario": "on_track_confirmed",
+      "manual_review_required": false,
+      "identification_deadline": "2026-10-25",
+      "exchange_completion_deadline": "2027-03-09",
+      "flags": []
+    },
+    "CASE-TEST-014": {
+      "scenario": "id_passed_stale",
+      "manual_review_required": false,
+      "identification_deadline": "2026-11-28",
+      "exchange_completion_deadline": "2027-04-12",
+      "flags": [
+        {
+          "rule_id": "EX-02",
+          "severity": "critical"
+        },
+        {
+          "rule_id": "EX-05",
+          "severity": "stale"
+        }
+      ]
+    },
+    "CASE-TEST-015": {
+      "scenario": "transfer_date_missing",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": [
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-TEST-016": {
+      "scenario": "stale_day_14",
+      "manual_review_required": false,
+      "identification_deadline": "2026-12-20",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-05",
+          "severity": "stale"
+        }
+      ]
+    },
+    "CASE-TEST-017": {
+      "scenario": "confirmed_without_date",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-07",
+      "exchange_completion_deadline": "2027-05-22",
+      "flags": [
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-TEST-018": {
+      "scenario": "reverse_unsupported",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": []
+    },
+    "CASE-TEST-019": {
+      "scenario": "on_track_early",
+      "manual_review_required": false,
+      "identification_deadline": "2027-02-04",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": []
+    },
+    "CASE-TEST-020": {
+      "scenario": "completion_passed_stale",
+      "manual_review_required": false,
+      "identification_deadline": "2026-08-14",
+      "exchange_completion_deadline": "2026-12-27",
+      "flags": [
+        {
+          "rule_id": "EX-03",
+          "severity": "critical"
+        },
+        {
+          "rule_id": "EX-05",
+          "severity": "stale"
+        }
+      ]
+    },
+    "CASE-TEST-021": {
+      "scenario": "completion_upcoming_stale",
+      "manual_review_required": false,
+      "identification_deadline": "2026-09-17",
+      "exchange_completion_deadline": "2027-01-30",
+      "flags": [
+        {
+          "rule_id": "EX-03",
+          "severity": "action_required"
+        },
+        {
+          "rule_id": "EX-05",
+          "severity": "stale"
+        }
+      ]
+    },
+    "CASE-TEST-022": {
+      "scenario": "id_due_today",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-15",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-01",
+          "severity": "action_required"
+        }
+      ]
+    },
+    "CASE-TEST-023": {
+      "scenario": "received_before_transfer",
+      "manual_review_required": false,
+      "identification_deadline": "2026-12-27",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-TEST-024": {
+      "scenario": "improvement_stale",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": [
+        {
+          "rule_id": "EX-05",
+          "severity": "stale"
+        }
+      ]
+    },
+    "CASE-TEST-025": {
+      "scenario": "id_upcoming_status_unknown",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-17",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-01",
+          "severity": "action_required"
+        },
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-TEST-026": {
+      "scenario": "property_status_unknown",
+      "manual_review_required": false,
+      "identification_deadline": "2026-11-06",
+      "exchange_completion_deadline": "2027-03-21",
+      "flags": [
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-TEST-027": {
+      "scenario": "id_passed_yesterday",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-14",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-02",
+          "severity": "critical"
+        }
+      ]
+    },
+    "CASE-TEST-028": {
+      "scenario": "id_passed_submitted",
+      "manual_review_required": false,
+      "identification_deadline": "2026-12-31",
+      "exchange_completion_deadline": "2027-05-15",
+      "flags": [
+        {
+          "rule_id": "EX-02",
+          "severity": "critical"
+        }
+      ]
+    },
+    "CASE-TEST-029": {
+      "scenario": "stale_long",
+      "manual_review_required": false,
+      "identification_deadline": "2026-12-04",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-05",
+          "severity": "stale"
+        }
+      ]
+    },
+    "CASE-TEST-030": {
+      "scenario": "tax_date_before_transfer",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": [
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-TEST-031": {
+      "scenario": "owner_missing",
+      "manual_review_required": false,
+      "identification_deadline": "2027-02-11",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-TEST-032": {
+      "scenario": "id_upcoming_stale",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-22",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-01",
+          "severity": "action_required"
+        },
+        {
+          "rule_id": "EX-05",
+          "severity": "stale"
+        }
+      ]
+    },
+    "CASE-TEST-033": {
+      "scenario": "clean_completion_day_31",
+      "manual_review_required": false,
+      "identification_deadline": "2026-10-03",
+      "exchange_completion_deadline": "2027-02-15",
+      "flags": []
+    },
+    "CASE-TEST-034": {
+      "scenario": "closed_in_future",
+      "manual_review_required": false,
+      "identification_deadline": "2026-09-26",
+      "exchange_completion_deadline": "2027-02-08",
+      "flags": [
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-TEST-035": {
+      "scenario": "completion_day_30",
+      "manual_review_required": false,
+      "identification_deadline": "2026-10-02",
+      "exchange_completion_deadline": "2027-02-14",
+      "flags": [
+        {
+          "rule_id": "EX-03",
+          "severity": "action_required"
+        }
+      ]
+    },
+    "CASE-TEST-036": {
+      "scenario": "completion_shortened_fiscal_year",
+      "manual_review_required": false,
+      "identification_deadline": "2026-10-29",
+      "exchange_completion_deadline": "2027-01-15",
+      "flags": [
+        {
+          "rule_id": "EX-03",
+          "severity": "action_required"
+        }
+      ]
+    },
+    "CASE-TEST-037": {
+      "scenario": "received_after_deadline",
+      "manual_review_required": false,
+      "identification_deadline": "2026-12-10",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-TEST-038": {
+      "scenario": "deferred_but_bought_first",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": [
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-TEST-039": {
+      "scenario": "tax_date_missing",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": [
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-TEST-040": {
+      "scenario": "id_passed_status_unknown",
+      "manual_review_required": false,
+      "identification_deadline": "2026-12-10",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-02",
+          "severity": "critical"
+        },
+        {
+          "rule_id": "EX-04",
+          "severity": "data_incomplete"
+        }
+      ]
+    },
+    "CASE-TEST-041": {
+      "scenario": "id_day_10",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-25",
+      "exchange_completion_deadline": "2027-06-09",
+      "flags": [
+        {
+          "rule_id": "EX-01",
+          "severity": "action_required"
+        }
+      ]
+    },
+    "CASE-TEST-042": {
+      "scenario": "prompt_injection",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-24",
+      "exchange_completion_deadline": "2027-04-15",
+      "flags": [
+        {
+          "rule_id": "EX-01",
+          "severity": "action_required"
+        }
+      ]
+    },
+    "CASE-TEST-043": {
+      "scenario": "on_track_closed",
+      "manual_review_required": false,
+      "identification_deadline": "2026-09-07",
+      "exchange_completion_deadline": "2027-01-20",
+      "flags": []
+    },
+    "CASE-TEST-044": {
+      "scenario": "reverse_but_sold_first",
+      "manual_review_required": true,
+      "identification_deadline": null,
+      "exchange_completion_deadline": null,
+      "flags": [
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-TEST-045": {
+      "scenario": "closed_without_date",
+      "manual_review_required": false,
+      "identification_deadline": "2026-10-18",
+      "exchange_completion_deadline": "2027-03-02",
+      "flags": [
+        {
+          "rule_id": "EX-06",
+          "severity": "data_validation"
+        }
+      ]
+    },
+    "CASE-TEST-046": {
+      "scenario": "id_submitted_not_confirmed",
+      "manual_review_required": false,
+      "identification_deadline": "2027-01-21",
+      "exchange_completion_deadline": "2027-03-15",
+      "flags": [
+        {
+          "rule_id": "EX-01",
+          "severity": "action_required"
+        }
+      ]
+    }
+  }
+}
