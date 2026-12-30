@@ -123,6 +123,7 @@ const query = (params: Record<string, string>) => {
 
 export const api = {
   login: (email: string, password: string) => write<{ token: string; user: User }>("POST", "/api/auth/login", { email, password }),
+  demoLogin: () => get<{ password: string | null }>("/api/auth/demo"),
   me: () => get<User>("/api/auth/me"),
   reference: () => get<Reference>("/api/reference"),
   dashboard: () => get<Dashboard>("/api/dashboard/summary"),

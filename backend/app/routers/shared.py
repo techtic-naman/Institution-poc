@@ -45,6 +45,12 @@ def login(body: Login, db: Db) -> dict:
     return {"token": auth.make_token(user), "user": user_view(user)}
 
 
+@router.get("/auth/demo")
+def demo_login() -> dict:
+    """The shared password for the login screen, only if SHOW_DEMO_PASSWORD is switched on."""
+    return {"password": settings.demo_password if settings.show_demo_password else None}
+
+
 @router.get("/auth/me")
 def me(user: CurrentUser) -> dict:
     return user_view(user)

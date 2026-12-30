@@ -14,7 +14,7 @@ export default function Cases() {
     <>
       <div className="title"><h1>Exchange cases</h1><a className="button primary" href="#/cases/new">New case</a></div>
       <div className="bar filters">
-        <input type="search" placeholder="Search" aria-label="Search cases" value={filters.q} onChange={(e) => set("q")(e.target.value)} />
+        <input type="search" placeholder="Case number, owner or note" aria-label="Search cases" value={filters.q} onChange={(e) => set("q")(e.target.value)} />
         <Select name="Exchange type" blank="All types" value={filters.exchange_type} options={OPTIONS.exchangeType} onChange={set("exchange_type")} />
         <Select name="Severity" blank="All severities" value={filters.severity} options={[...OPTIONS.severity, "none"]} onChange={set("severity")} />
         <label className="check"><input type="checkbox" checked={!!filters.manual_review} onChange={(e) => set("manual_review")(e.target.checked ? "true" : "")} />Manual date review only</label>

@@ -12,6 +12,7 @@ from fastapi.testclient import TestClient
 from pydantic import ValidationError
 
 from app import llm
+from app.config import settings
 from app.explain import ExplanationOutput
 from app.main import app, health, serve_website
 from app.seed import seed_data
@@ -101,7 +102,7 @@ def test_server_also_serves_the_built_website(tmp_path):
 
 
 def test_every_endpoint_needs_login(anonymous):
-    open_paths = {"/api/health", "/api/auth/login"}
+    open_paths = {"/api/health", "/api/auth/login", "/api/auth/demo"}
     checked = 0
     for path, methods in app.openapi()["paths"].items():
         if path in open_paths:
@@ -125,6 +126,13 @@ def test_login_and_forged_token(anonymous):
     for value in (token[:-1] + ("0" if token[-1] != "0" else "1"), "a.b", "", "\u00e9.x"):
         r = anonymous.get("/api/auth/me", headers={"Authorization": f"Bearer {value}".encode()})
         assert r.status_code == 401
+
+
+def test_password_is_shown_only_when_switched_on(anonymous, monkeypatch):
+    monkeypatch.setattr(settings, "show_demo_password", False)
+    assert anonymous.get("/api/auth/demo").json() == {"password": None}
+    monkeypatch.setattr(settings, "show_demo_password", True)
+    assert anonymous.get("/api/auth/demo").json() == {"password": "test-password"}
 
 
 def test_admin_actions_need_admin(client):

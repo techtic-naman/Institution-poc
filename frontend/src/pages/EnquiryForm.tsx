@@ -9,12 +9,18 @@ const BLANK = {
   contact_role: "", exchange_type: "", property_location: "", estimated_value: "", expected_closing_date: "", transaction_stage: "",
 };
 
+const EXAMPLE_TEXT = "Example: We are selling a warehouse in Mesa, AZ for $2.5M. The contract is signed and we close on March 12. We want to buy another property afterwards.";
+const EXAMPLES: Partial<Record<keyof typeof BLANK, string>> = {
+  contact_name: "Example: Dana Whitfield", contact_email: "Example: dana@example.com", contact_phone: "Example: 555-0100",
+  property_location: "Example: Mesa, AZ",
+};
+
 export default function EnquiryForm() {
   const [form, setForm] = useState(BLANK);
   const { data: ref } = useLoad(api.reference, []);
   const { busy, error, run } = useAction();
   const set = (key: keyof typeof BLANK) => (value: string) => setForm({ ...form, [key]: value });
-  const input = (key: keyof typeof BLANK, type = "text") => <input type={type} value={form[key]} onChange={(e) => set(key)(e.target.value)} />;
+  const input = (key: keyof typeof BLANK, type = "text") => <input type={type} placeholder={EXAMPLES[key]} value={form[key]} onChange={(e) => set(key)(e.target.value)} />;
   const submit = (e: FormEvent) => {
     e.preventDefault();
     run("save", async () => {
@@ -29,12 +35,12 @@ export default function EnquiryForm() {
       <Notice kind="warn">Use fictional details only.</Notice>
       <Panel title="Enquiry">
         <Labelled text="Enquiry text (required)" hint="Paste or type the message as it was received.">
-          <textarea required minLength={5} maxLength={5000} rows={6} value={form.narrative} onChange={(e) => set("narrative")(e.target.value)} />
+          <textarea required placeholder={EXAMPLE_TEXT} minLength={5} maxLength={5000} rows={6} value={form.narrative} onChange={(e) => set("narrative")(e.target.value)} />
         </Labelled>
         <div className="grid">
           <Labelled text="Source"><Select value={form.source_channel} options={OPTIONS.source} onChange={set("source_channel")} /></Labelled>
           <Labelled text="Referral partner">
-            <input list="partners" value={form.referral_partner_name} onChange={(e) => set("referral_partner_name")(e.target.value)} />
+            <input list="partners" placeholder="Choose or type a partner" value={form.referral_partner_name} onChange={(e) => set("referral_partner_name")(e.target.value)} />
             <datalist id="partners">{ref?.referral_partners.map((p) => <option key={p.name} value={p.name}>{label(p.type)}</option>)}</datalist>
           </Labelled>
         </div>
@@ -51,7 +57,7 @@ export default function EnquiryForm() {
         <div className="grid">
           <Labelled text="Exchange type"><Select blank="Not known" value={form.exchange_type} options={OPTIONS.exchangeType.slice(0, 3)} onChange={set("exchange_type")} /></Labelled>
           <Labelled text="Property location" hint="City and state only">{input("property_location")}</Labelled>
-          <Labelled text="Estimated value (USD)"><input type="number" min={0} step={1} max={2000000000} value={form.estimated_value} onChange={(e) => set("estimated_value")(e.target.value)} /></Labelled>
+          <Labelled text="Estimated value (USD)"><input type="number" placeholder="Example: 2500000" min={0} step={1} max={2000000000} value={form.estimated_value} onChange={(e) => set("estimated_value")(e.target.value)} /></Labelled>
           <Labelled text="Expected closing date">{input("expected_closing_date", "date")}</Labelled>
           <Labelled text="Transaction stage"><Select blank="Not known" value={form.transaction_stage} options={OPTIONS.stage.slice(0, 4)} onChange={set("transaction_stage")} /></Labelled>
         </div>

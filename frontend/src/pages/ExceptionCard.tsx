@@ -26,7 +26,7 @@ export default function ExceptionCard({ x, onChange, showCase }: { x: CaseExcept
       </p>
       {x.status === "cleared" ? <p className="muted">Closed by the rules: the condition is no longer true.</p> : (
         <div className="bar">
-          {active && <input aria-label={`Note for ${x.title}`} maxLength={1000} placeholder="Note (needed to resolve)" value={note} onChange={(e) => setNote(e.target.value)} />}
+          {active && <input aria-label={`Note for ${x.title}`} maxLength={1000} placeholder="Example: Client confirmed by phone (needed to resolve)" value={note} onChange={(e) => setNote(e.target.value)} />}
           {x.status === "open" && <button disabled={!!busy} onClick={() => move("acknowledged")}>Acknowledge</button>}
           {active && <button disabled={!!busy || !(note.trim() || x.note)} onClick={() => move("resolved")}>Resolve</button>}
           {x.status !== "open" && <button disabled={!!busy} onClick={() => move("open")}>Reopen</button>}

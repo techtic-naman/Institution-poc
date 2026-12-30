@@ -29,6 +29,8 @@ class Settings(BaseSettings):
     # Shared password for the demo accounts, and the key that signs login sessions. Both must be set in .env.
     demo_password: str = ""
     session_secret: str = ""
+    # Shows the shared password on the login screen. Anyone who can open the page can then log in.
+    show_demo_password: bool = False
     session_hours: int = 12
 
     @model_validator(mode="after")

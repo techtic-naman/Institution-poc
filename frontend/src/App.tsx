@@ -29,7 +29,9 @@ function useRoute(): string[] {
 function Login({ onLogin }: { onLogin: (u: User) => void }) {
   const [email, setEmail] = useState("operations@example.com");
   const [password, setPassword] = useState("");
+  const [shown, setShown] = useState("");
   const { busy, error, run } = useAction();
+  useEffect(() => { api.demoLogin().then(({ password: p }) => { if (p) { setShown(p); setPassword((typed) => typed || p); } }).catch(() => {}); }, []);
   const submit = (e: FormEvent) => {
     e.preventDefault();
     run("login", async () => { const r = await api.login(email, password); session.set(r.token); onLogin(r.user); });
@@ -48,8 +50,8 @@ function Login({ onLogin }: { onLogin: (u: User) => void }) {
             <option value="admin@example.com">Demo administrator</option>
           </select>
         </Labelled>
-        <Labelled text="Password">
-          <input type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} />
+        <Labelled text="Password" hint={shown && `Demo password: ${shown}`}>
+          <input type="password" placeholder="Enter the demo password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} />
         </Labelled>
         {error && <Notice kind="error">{error}</Notice>}
         <button className="primary" disabled={!!busy}>{busy ? "Logging in…" : "Log in"}</button>

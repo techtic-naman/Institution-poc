@@ -51,19 +51,19 @@ export default function CaseForm({ existing, onSaved, onCancel }: { existing?: E
         <div className="grid">
           <Labelled text="Exchange type" hint="Deferred exchanges get calculated dates. Other types need manual review, unless a proposed rule is switched on in Demo admin."><Select value={form.exchange_type} options={OPTIONS.exchangeType} onChange={set("exchange_type")} /></Labelled>
           <Labelled text="Case owner">
-            <input list="owners" maxLength={100} value={form.case_owner} onChange={(e) => set("case_owner")(e.target.value)} />
+            <input list="owners" placeholder="Choose or type a name" maxLength={100} value={form.case_owner} onChange={(e) => set("case_owner")(e.target.value)} />
             <datalist id="owners">{ref?.case_owners.map((o) => <option key={o} value={o} />)}</datalist>
           </Labelled>
           <Labelled text="Identification status"><Select value={form.identification_status} options={OPTIONS.identification} onChange={set("identification_status")} /></Labelled>
           <Labelled text="Replacement property status"><Select value={form.replacement_property_status} options={OPTIONS.replacement} onChange={set("replacement_property_status")} /></Labelled>
           {DATES.map(([key, text, hint]) => <Labelled key={key} text={text} hint={hint}><input type="date" value={form[key]} onChange={(e) => set(key)(e.target.value)} /></Labelled>)}
-          <Labelled text="Next expected milestone"><input maxLength={300} value={form.step_text} onChange={(e) => set("step_text")(e.target.value)} /></Labelled>
+          <Labelled text="Next expected milestone"><input maxLength={300} placeholder="Example: Property inspection" value={form.step_text} onChange={(e) => set("step_text")(e.target.value)} /></Labelled>
           <Labelled text="Milestone date"><input type="date" value={form.step_date} onChange={(e) => set("step_date")(e.target.value)} /></Labelled>
         </div>
         <h3>Tasks</h3>
         {tasks.map((t, i) => (
           <div className="bar" key={i}>
-            <input required aria-label="Task" placeholder="Task" value={t.description} onChange={(e) => setTask(i, { description: e.target.value })} />
+            <input required aria-label="Task" placeholder="Example: Call the title company" value={t.description} onChange={(e) => setTask(i, { description: e.target.value })} />
             <input aria-label="Task owner" placeholder="Owner" value={t.owner ?? ""} onChange={(e) => setTask(i, { owner: e.target.value })} />
             <input type="date" aria-label="Task due date" value={t.due_date ?? ""} onChange={(e) => setTask(i, { due_date: e.target.value })} />
             <label className="check"><input type="checkbox" checked={t.status === "done"} onChange={(e) => setTask(i, { status: e.target.checked ? "done" : "open" })} />Done</label>
@@ -71,7 +71,7 @@ export default function CaseForm({ existing, onSaved, onCancel }: { existing?: E
           </div>
         ))}
         <button type="button" onClick={() => setTasks([...tasks, { description: "", owner: "", due_date: "", status: "open" }])}>Add task</button>
-        <Labelled text="Notes"><textarea rows={3} maxLength={5000} value={form.notes} onChange={(e) => set("notes")(e.target.value)} /></Labelled>
+        <Labelled text="Notes"><textarea rows={3} placeholder="Example: Client is touring properties. Next call on Friday." maxLength={5000} value={form.notes} onChange={(e) => set("notes")(e.target.value)} /></Labelled>
         {error && <Notice kind="error">{error}</Notice>}
         <div className="bar">
           <button className="primary" disabled={!!busy}>{busy ? "Saving…" : "Save case"}</button>
